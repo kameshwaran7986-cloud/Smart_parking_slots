@@ -1,0 +1,92 @@
+h1 {
+    text-align: center;
+    color: rgb(27, 80, 120);
+    text-decoration: underline;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+body {
+    background-color: lightblue;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+p {
+    color: rgb(0, 100, 100);
+    font-size: 18px;
+}
+
+.menu {
+    background-color: white;
+    padding: 15px;
+    margin: 20px;
+}
+
+.menu a {
+    color: blue;
+    margin: 15px;
+    text-decoration: none;
+}
+
+.box {
+    background-color: white;
+    width: 80%;
+    padding: 20px;
+    margin: 20px auto;
+    border: 3px double rgb(27, 80, 120);
+}
+
+.gridcontainer {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+}
+
+.gridcontainer div {
+    background-color: lightyellow;
+    padding: 15px;
+    border: 2px solid green;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 2px solid blue;
+    padding: 10px;
+}
+
+th {
+    background-color: lightblue;
+}
+
+.available {
+    color: green;
+}
+
+.occupied {
+    color: red;
+}
+
+input, select {
+    padding: 8px;
+    margin: 8px;
+}
+
+button {
+    background-color: green;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+}
+
+button:hover {
+    background-color: red;
+}
+
+#result {
+    color: green;
+}
