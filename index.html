@@ -22,15 +22,15 @@
 
         <div class="gridcontainer">
             <div>
-                <h3>12</h3>
+                <h3 id="total-count">6</h3>
                 <p>Total Slots</p>
             </div>
             <div>
-                <h3 id="available-count">8</h3>
+                <h3 id="available-count">4</h3>
                 <p>Available Slots</p>
             </div>
             <div>
-                <h3 id="occupied-count">4</h3>
+                <h3 id="occupied-count">2</h3>
                 <p>Occupied Slots</p>
             </div>
         </div>
@@ -50,37 +50,37 @@
                 <td>P1</td>
                 <td>-</td>
                 <td>-</td>
-                <td class="available">Available</td>
+                <td class="status available">Available</td>
             </tr>
             <tr>
                 <td>P2</td>
                 <td>TN 01 AB 1234</td>
                 <td>9000000001</td>
-                <td class="occupied">Occupied</td>
+                <td class="status occupied">Occupied</td>
             </tr>
             <tr>
                 <td>P3</td>
                 <td>-</td>
                 <td>-</td>
-                <td class="available">Available</td>
+                <td class="status available">Available</td>
             </tr>
             <tr>
                 <td>P4</td>
                 <td>-</td>
                 <td>-</td>
-                <td class="available">Available</td>
+                <td class="status available">Available</td>
             </tr>
             <tr>
                 <td>P5</td>
                 <td>TN 02 CD 5678</td>
                 <td>9000000002</td>
-                <td class="occupied">Occupied</td>
+                <td class="status occupied">Occupied</td>
             </tr>
             <tr>
                 <td>P6</td>
                 <td>-</td>
                 <td>-</td>
-                <td class="available">Available</td>
+                <td class="status available">Available</td>
             </tr>
         </table>
     </div>
@@ -99,11 +99,12 @@
             <input type="tel" id="mobile" pattern="[0-9]{10}" maxlength="10" inputmode="numeric" title="Enter a 10-digit mobile number" required>
 
             <label>Select Slot</label>
-            <select id="slot">
-                <option>P1</option>
-                <option>P3</option>
-                <option>P4</option>
-                <option>P6</option>
+            <select id="slot" required>
+                <option value="" selected disabled>Choose an available slot</option>
+                <option value="P1">P1</option>
+                <option value="P3">P3</option>
+                <option value="P4">P4</option>
+                <option value="P6">P6</option>
             </select>
 
             <button type="submit">Book Now</button>
