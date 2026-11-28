@@ -14,7 +14,6 @@
         <a href="#home">Home</a>
         <a href="#slots">Parking Slots</a>
         <a href="#booking">Booking</a>
-        <a href="#about">About</a>
     </div>
 
     <div id="home" class="box">
@@ -27,11 +26,11 @@
                 <p>Total Slots</p>
             </div>
             <div>
-                <h3>8</h3>
+                <h3 id="available-count">8</h3>
                 <p>Available Slots</p>
             </div>
             <div>
-                <h3>4</h3>
+                <h3 id="occupied-count">4</h3>
                 <p>Occupied Slots</p>
             </div>
         </div>
@@ -43,37 +42,44 @@
         <table>
             <tr>
                 <th>Slot</th>
-                <th>Vehicle</th>
+                <th>Vehicle Registration</th>
+                <th>Mobile Number</th>
                 <th>Status</th>
             </tr>
             <tr>
                 <td>P1</td>
-                <td>Car</td>
+                <td>-</td>
+                <td>-</td>
                 <td class="available">Available</td>
             </tr>
             <tr>
                 <td>P2</td>
-                <td>Car</td>
+                <td>TN 01 AB 1234</td>
+                <td>9000000001</td>
                 <td class="occupied">Occupied</td>
             </tr>
             <tr>
                 <td>P3</td>
-                <td>Bike</td>
+                <td>-</td>
+                <td>-</td>
                 <td class="available">Available</td>
             </tr>
             <tr>
                 <td>P4</td>
-                <td>Car</td>
+                <td>-</td>
+                <td>-</td>
                 <td class="available">Available</td>
             </tr>
             <tr>
                 <td>P5</td>
-                <td>Bike</td>
+                <td>TN 02 CD 5678</td>
+                <td>9000000002</td>
                 <td class="occupied">Occupied</td>
             </tr>
             <tr>
                 <td>P6</td>
-                <td>Car</td>
+                <td>-</td>
+                <td>-</td>
                 <td class="available">Available</td>
             </tr>
         </table>
@@ -88,6 +94,9 @@
 
             <label>Vehicle Number</label>
             <input type="text" id="vehicle" required>
+
+            <label>Mobile Number</label>
+            <input type="tel" id="mobile" pattern="[0-9]{10}" maxlength="10" inputmode="numeric" title="Enter a 10-digit mobile number" required>
 
             <label>Select Slot</label>
             <select id="slot">
